@@ -1,1 +1,886 @@
-
+[
+  {
+    "id": 1,
+    "nick": "m0NESY",
+    "team": "Falcons",
+    "avatar": "https://i.pinimg.com/736x/49/a8/91/49a8912a97db9d6768e8841a1d2b4340.jpg",
+    "worldRank": 1,
+    "rating": 9250,
+    "stats": { "kd": 1.58, "winrate": 76, "matches": 412, "hs": 61, "adr": 92.4 },
+    "awards": [{ "title": "Global Elite", "icon": "https://cdn-icons-png.flaticon.com/512/5260/5260670.png" }],
+    "matchHistory": [
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "21.07.2026, 18:30", "kda": "32/12/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "21.07.2026, 15:20", "kda": "28/19/4" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 21:10", "kda": "25/14/6" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 18:45", "kda": "22/20/3" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 20:00", "kda": "30/15/4" }
+    ]
+  },
+  {
+    "id": 2,
+    "nick": "bracker_pro",
+    "team": "T1_AC",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=bracker_pro",
+    "worldRank": 2,
+    "rating": 8980,
+    "stats": { "kd": 1.51, "winrate": 73, "matches": 385, "hs": 58, "adr": 89.1 },
+    "awards": [{ "title": "MVP Сезона", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:15", "kda": "29/16/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 16:00", "kda": "26/14/3" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "loss", "score": "13:16", "date": "20.07.2026, 22:30", "kda": "20/21/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:7", "date": "20.07.2026, 19:10", "kda": "24/11/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "19.07.2026, 21:45", "kda": "27/18/6" }
+    ]
+  },
+  {
+    "id": 3,
+    "nick": "Cham4rck",
+    "team": "G2_ESPORTS",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Cham4rck",
+    "worldRank": 3,
+    "rating": 8750,
+    "stats": { "kd": 1.45, "winrate": 71, "matches": 350, "hs": 55, "adr": 86.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:10", "date": "21.07.2026, 17:00", "kda": "25/15/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "15:16", "date": "21.07.2026, 14:30", "kda": "23/22/5" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 20:15", "kda": "28/17/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:8", "date": "20.07.2026, 17:45", "kda": "21/13/6" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "19.07.2026, 22:00", "kda": "26/19/4" }
+    ]
+  },
+  {
+    "id": 4,
+    "nick": "Lopushok",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lopushok",
+    "worldRank": 4,
+    "rating": 8520,
+    "stats": { "kd": 1.41, "winrate": 69, "matches": 310, "hs": 53, "adr": 84.2 },
+    "awards": [{ "title": "1000 Kills", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:9", "date": "21.07.2026, 18:00", "kda": "27/14/2" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 15:30", "kda": "24/16/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "12:16", "date": "20.07.2026, 21:00", "kda": "18/20/3" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 18:20", "kda": "25/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:10", "date": "19.07.2026, 20:45", "kda": "22/15/6" }
+    ]
+  },
+  {
+    "id": 5,
+    "nick": "S1Li",
+    "team": "FAZE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=S1Li",
+    "worldRank": 5,
+    "rating": 8310,
+    "stats": { "kd": 1.38, "winrate": 68, "matches": 295, "hs": 51, "adr": 82.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:30", "kda": "26/17/4" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 16:15", "kda": "21/21/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "20.07.2026, 22:10", "kda": "29/13/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 19:00", "kda": "24/16/4" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:14", "date": "19.07.2026, 21:30", "kda": "27/19/5" }
+    ]
+  },
+  {
+    "id": 6,
+    "nick": "Cher1on",
+    "team": "VITALITY",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Cher1on",
+    "worldRank": 6,
+    "rating": 8150,
+    "stats": { "kd": 1.35, "winrate": 67, "matches": 280, "hs": 50, "adr": 81.5 },
+    "awards": [{ "title": "Clutch Master", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:10", "date": "21.07.2026, 18:45", "kda": "25/15/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:13", "date": "21.07.2026, 15:00", "kda": "23/18/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "13:16", "date": "20.07.2026, 20:30", "kda": "19/20/3" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:9", "date": "20.07.2026, 17:15", "kda": "28/14/4" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 22:45", "kda": "26/17/6" }
+    ]
+  },
+  {
+    "id": 7,
+    "nick": "Seishiro",
+    "team": "LIQUID",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Seishiro",
+    "worldRank": 7,
+    "rating": 7980,
+    "stats": { "kd": 1.32, "winrate": 65, "matches": 265, "hs": 49, "adr": 80.1 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:00", "kda": "24/16/3" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 16:30", "kda": "22/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "20.07.2026, 21:45", "kda": "27/13/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 18:00", "kda": "25/19/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:10", "date": "19.07.2026, 20:15", "kda": "23/15/6" }
+    ]
+  },
+  {
+    "id": 8,
+    "nick": "SqLen",
+    "team": "T1_AC",
+    "avatar": "https://avatars.dzeninfra.ru/get-zen_brief/271828/pub_6a5c32dc926eb16c63bab72a_6a5c32e56117a15f238b180d/scale_1200",
+    "worldRank": 8,
+    "rating": 7850,
+    "stats": { "kd": 1.27, "winrate": 74, "matches": 25, "hs": 49, "adr": 72.1 },
+    "awards": [{ "title": "MVP Сезона", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }, { "title": "1000 Kills", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "19.07.2026, 02:55", "kda": "30/17/4" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:3", "date": "19.07.2026, 01:14", "kda": "27/10/2" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:7", "date": "18.07.2026, 22:30", "kda": "15/15/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:5", "date": "17.07.2026, 22:10", "kda": "29/10/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "17.07.2026, 19:45", "kda": "21/19/3" }
+    ]
+  },
+  {
+    "id": 9,
+    "nick": "Krieg",
+    "team": "SPIRIT",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Krieg",
+    "worldRank": 9,
+    "rating": 7720,
+    "stats": { "kd": 1.25, "winrate": 63, "matches": 240, "hs": 47, "adr": 78.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 18:15", "kda": "24/17/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "12:16", "date": "21.07.2026, 15:45", "kda": "18/21/4" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 20:00", "kda": "26/15/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:30", "kda": "23/18/6" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "19.07.2026, 21:00", "kda": "25/16/4" }
+    ]
+  },
+  {
+    "id": 10,
+    "nick": "AWP_God",
+    "team": "CLOUD9",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AWP_God",
+    "worldRank": 10,
+    "rating": 7600,
+    "stats": { "kd": 1.22, "winrate": 62, "matches": 225, "hs": 45, "adr": 77.2 },
+    "awards": [{ "title": "Ace Master", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:14", "date": "21.07.2026, 19:45", "kda": "27/19/3" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:00", "kda": "20/22/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 22:15", "kda": "28/14/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 19:30", "kda": "25/16/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:8", "date": "19.07.2026, 20:45", "kda": "24/13/6" }
+    ]
+  },
+  {
+    "id": 11,
+    "nick": "x_Sniper_x",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=x_Sniper_x",
+    "worldRank": 11,
+    "rating": 7450,
+    "stats": { "kd": 1.20, "winrate": 61, "matches": 210, "hs": 44, "adr": 76.0 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:10", "date": "21.07.2026, 18:30", "kda": "23/15/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:12", "date": "21.07.2026, 15:00", "kda": "25/18/3" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 21:30", "kda": "19/20/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "20.07.2026, 18:15", "kda": "26/14/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:13", "date": "19.07.2026, 22:00", "kda": "24/17/5" }
+    ]
+  },
+  {
+    "id": 12,
+    "nick": "Tacticus_RU",
+    "team": "MOUZ",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Tacticus_RU",
+    "worldRank": 12,
+    "rating": 7320,
+    "stats": { "kd": 1.18, "winrate": 60, "matches": 195, "hs": 43, "adr": 75.1 },
+    "awards": [{ "title": "IGL Master", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 19:00", "kda": "21/21/6" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 16:30", "kda": "24/16/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "20.07.2026, 20:45", "kda": "27/13/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 17:00", "kda": "23/19/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:10", "date": "19.07.2026, 21:15", "kda": "25/15/4" }
+    ]
+  },
+  {
+    "id": 13,
+    "nick": "EcoRound_King",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=EcoRound_King",
+    "worldRank": 13,
+    "rating": 7180,
+    "stats": { "kd": 1.15, "winrate": 59, "matches": 180, "hs": 42, "adr": 74.3 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 18:00", "kda": "22/17/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "13:16", "date": "21.07.2026, 14:30", "kda": "18/20/3" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 22:00", "kda": "25/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 19:15", "kda": "24/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 20:30", "kda": "26/14/3" }
+    ]
+  },
+  {
+    "id": 14,
+    "nick": "NoScopeGod",
+    "team": "NIP",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=NoScopeGod",
+    "worldRank": 14,
+    "rating": 7050,
+    "stats": { "kd": 1.13, "winrate": 58, "matches": 170, "hs": 41, "adr": 73.5 },
+    "awards": [{ "title": "Deagle OneTap", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:30", "kda": "23/16/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 16:00", "kda": "20/21/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "20.07.2026, 21:15", "kda": "27/13/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 18:45", "kda": "24/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:14", "date": "19.07.2026, 22:30", "kda": "25/19/5" }
+    ]
+  },
+  {
+    "id": 15,
+    "nick": "FlashBang_Daily",
+    "team": "ENCE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=FlashBang_Daily",
+    "worldRank": 15,
+    "rating": 6920,
+    "stats": { "kd": 1.11, "winrate": 57, "matches": 160, "hs": 40, "adr": 72.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:10", "date": "21.07.2026, 18:15", "kda": "22/15/6" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:13", "date": "21.07.2026, 15:30", "kda": "24/18/4" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "loss", "score": "12:16", "date": "20.07.2026, 20:00", "kda": "17/21/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:9", "date": "20.07.2026, 17:45", "kda": "26/14/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:11", "date": "19.07.2026, 21:00", "kda": "23/16/4" }
+    ]
+  },
+  {
+    "id": 16,
+    "nick": "Silent_Step",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Silent_Step",
+    "worldRank": 16,
+    "rating": 6800,
+    "stats": { "kd": 1.09, "winrate": 56, "matches": 150, "hs": 39, "adr": 71.5 },
+    "awards": [{ "title": "Lurker Pro", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 19:45", "kda": "21/21/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 16:15", "kda": "24/17/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 22:30", "kda": "25/14/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:00", "kda": "23/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:10", "date": "19.07.2026, 20:15", "kda": "26/15/3" }
+    ]
+  },
+  {
+    "id": 17,
+    "nick": "Pixel_Perfect",
+    "team": "Astralis",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Pixel_Perfect",
+    "worldRank": 17,
+    "rating": 6680,
+    "stats": { "kd": 1.07, "winrate": 55, "matches": 145, "hs": 38, "adr": 70.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 18:30", "kda": "22/16/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "loss", "score": "14:16", "date": "21.07.2026, 15:00", "kda": "19/20/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 21:45", "kda": "24/15/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 18:15", "kda": "23/18/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 22:00", "kda": "25/17/5" }
+    ]
+  },
+  {
+    "id": 18,
+    "nick": "Frag_Out",
+    "team": "Heroic",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Frag_Out",
+    "worldRank": 18,
+    "rating": 6550,
+    "stats": { "kd": 1.05, "winrate": 54, "matches": 140, "hs": 37, "adr": 69.5 },
+    "awards": [{ "title": "Entry Fragger", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "23/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:30", "kda": "18/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 20:15", "kda": "26/14/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 17:45", "kda": "24/16/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "19.07.2026, 21:30", "kda": "25/19/3" }
+    ]
+  },
+  {
+    "id": 19,
+    "nick": "Bomb_Planted",
+    "team": "BIG",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Bomb_Planted",
+    "worldRank": 19,
+    "rating": 6420,
+    "stats": { "kd": 1.03, "winrate": 53, "matches": 135, "hs": 36, "adr": 68.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:45", "kda": "20/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "21.07.2026, 15:15", "kda": "24/15/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 22:00", "kda": "23/18/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 19:30", "kda": "25/16/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 20:45", "kda": "27/14/5" }
+    ]
+  },
+  {
+    "id": 20,
+    "nick": "Defuse_Kit",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Defuse_Kit",
+    "worldRank": 20,
+    "rating": 6300,
+    "stats": { "kd": 1.01, "winrate": 52, "matches": 130, "hs": 35, "adr": 67.5 },
+    "awards": [{ "title": "Support God", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:15", "kda": "21/17/6" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 16:00", "kda": "19/20/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "20.07.2026, 21:30", "kda": "25/13/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 18:00", "kda": "22/16/5" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:14", "date": "19.07.2026, 22:15", "kda": "24/19/3" }
+    ]
+  },
+  {
+    "id": 21,
+    "nick": "Silver_Elite",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Silver_Elite",
+    "worldRank": 21,
+    "rating": 6180,
+    "stats": { "kd": 0.99, "winrate": 51, "matches": 125, "hs": 34, "adr": 66.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 18:30", "kda": "18/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:45", "kda": "23/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 20:15", "kda": "24/15/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:30", "kda": "22/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 21:00", "kda": "19/20/5" }
+    ]
+  },
+  {
+    "id": 22,
+    "nick": "Global_Elite",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Global_Elite",
+    "worldRank": 22,
+    "rating": 6050,
+    "stats": { "kd": 0.97, "winrate": 50, "matches": 120, "hs": 33, "adr": 65.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "22/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 16:15", "kda": "17/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 22:45", "kda": "25/14/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:15", "kda": "23/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:10", "date": "19.07.2026, 20:30", "kda": "24/15/3" }
+    ]
+  },
+  {
+    "id": 23,
+    "nick": "Faceit_Lvl10",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Faceit_Lvl10",
+    "worldRank": 23,
+    "rating": 5920,
+    "stats": { "kd": 0.95, "winrate": 49, "matches": 115, "hs": 32, "adr": 64.8 },
+    "awards": [{ "title": "Try Hard", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 18:45", "kda": "20/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "21.07.2026, 15:30", "kda": "23/15/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 21:00", "kda": "24/17/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 18:30", "kda": "22/16/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "13:16", "date": "19.07.2026, 22:15", "kda": "18/20/5" }
+    ]
+  },
+  {
+    "id": 24,
+    "nick": "Elo_Booster",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elo_Booster",
+    "worldRank": 24,
+    "rating": 5800,
+    "stats": { "kd": 0.93, "winrate": 48, "matches": 110, "hs": 31, "adr": 63.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:30", "kda": "21/16/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 16:45", "kda": "19/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 20:00", "kda": "25/14/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:15", "kda": "23/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 21:45", "kda": "24/17/3" }
+    ]
+  },
+  {
+    "id": 25,
+    "nick": "Try_Hard",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Try_Hard",
+    "worldRank": 25,
+    "rating": 5680,
+    "stats": { "kd": 0.91, "winrate": 47, "matches": 105, "hs": 30, "adr": 62.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 18:15", "kda": "17/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:00", "kda": "22/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 22:30", "kda": "24/15/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "15:16", "date": "20.07.2026, 19:45", "kda": "20/21/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 20:15", "kda": "26/14/5" }
+    ]
+  },
+  {
+    "id": 26,
+    "nick": "Casual_Gamer",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Casual_Gamer",
+    "worldRank": 26,
+    "rating": 5550,
+    "stats": { "kd": 0.89, "winrate": 46, "matches": 100, "hs": 29, "adr": 61.5 },
+    "awards": [{ "title": "Casual Pro", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:15", "kda": "21/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:30", "kda": "18/20/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 21:00", "kda": "23/15/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 18:15", "kda": "22/19/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 22:45", "kda": "19/21/3" }
+    ]
+  },
+  {
+    "id": 27,
+    "nick": "Pro_Player",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Pro_Player",
+    "worldRank": 27,
+    "rating": 5420,
+    "stats": { "kd": 0.87, "winrate": 45, "matches": 95, "hs": 28, "adr": 60.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:00", "kda": "19/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 15:15", "kda": "24/14/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 20:30", "kda": "23/16/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:45", "kda": "22/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 21:15", "kda": "20/21/5" }
+    ]
+  },
+  {
+    "id": 28,
+    "nick": "Noob_Master",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Noob_Master",
+    "worldRank": 28,
+    "rating": 5300,
+    "stats": { "kd": 0.85, "winrate": 44, "matches": 90, "hs": 27, "adr": 59.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:45", "kda": "21/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 16:00", "kda": "17/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 22:15", "kda": "23/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:30", "kda": "22/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:11", "date": "19.07.2026, 20:45", "kda": "24/16/3" }
+    ]
+  },
+  {
+    "id": 29,
+    "nick": "Lag_Switch",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lag_Switch",
+    "worldRank": 29,
+    "rating": 5180,
+    "stats": { "kd": 0.83, "winrate": 43, "matches": 85, "hs": 26, "adr": 58.8 },
+    "awards": [{ "title": "Ping Peak", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 18:30", "kda": "18/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:45", "kda": "22/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 21:00", "kda": "23/15/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 18:15", "kda": "19/20/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:13", "date": "19.07.2026, 22:30", "kda": "24/18/5" }
+    ]
+  },
+  {
+    "id": 30,
+    "nick": "Ping_Peak",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ping_Peak",
+    "worldRank": 30,
+    "rating": 5050,
+    "stats": { "kd": 0.81, "winrate": 42, "matches": 80, "hs": 25, "adr": 57.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "21/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 16:15", "kda": "20/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 20:45", "kda": "24/14/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 17:30", "kda": "22/16/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "19.07.2026, 21:00", "kda": "18/21/3" }
+    ]
+  },
+  {
+    "id": 31,
+    "nick": "Drop_AWP",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Drop_AWP",
+    "worldRank": 31,
+    "rating": 4920,
+    "stats": { "kd": 0.79, "winrate": 41, "matches": 75, "hs": 24, "adr": 56.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:45", "kda": "19/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "21.07.2026, 15:30", "kda": "22/15/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 22:00", "kda": "23/17/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 19:15", "kda": "21/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 20:30", "kda": "20/21/5" }
+    ]
+  },
+  {
+    "id": 32,
+    "nick": "Eco_Warrior",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Eco_Warrior",
+    "worldRank": 32,
+    "rating": 4800,
+    "stats": { "kd": 0.77, "winrate": 40, "matches": 70, "hs": 23, "adr": 55.5 },
+    "awards": [{ "title": "Eco Master", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:15", "kda": "20/16/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:00", "kda": "17/20/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 21:30", "kda": "23/14/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 18:00", "kda": "21/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 22:15", "kda": "18/21/3" }
+    ]
+  },
+  {
+    "id": 33,
+    "nick": "Force_Buy",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Force_Buy",
+    "worldRank": 33,
+    "rating": 4680,
+    "stats": { "kd": 0.75, "winrate": 39, "matches": 65, "hs": 22, "adr": 54.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 18:30", "kda": "16/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:45", "kda": "21/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 20:15", "kda": "22/15/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "15:16", "date": "20.07.2026, 17:30", "kda": "19/20/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 21:00", "kda": "24/14/5" }
+    ]
+  },
+  {
+    "id": 34,
+    "nick": "Full_Buy",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Full_Buy",
+    "worldRank": 34,
+    "rating": 4550,
+    "stats": { "kd": 0.73, "winrate": 38, "matches": 60, "hs": 21, "adr": 53.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "20/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:15", "kda": "17/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 22:45", "kda": "22/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:15", "kda": "21/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 20:30", "kda": "18/21/3" }
+    ]
+  },
+  {
+    "id": 35,
+    "nick": "Save_Round",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Save_Round",
+    "worldRank": 35,
+    "rating": 4420,
+    "stats": { "kd": 0.71, "winrate": 37, "matches": 55, "hs": 20, "adr": 52.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 18:45", "kda": "19/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 15:30", "kda": "23/14/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 21:00", "kda": "21/16/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "20.07.2026, 18:30", "kda": "17/20/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 22:15", "kda": "22/17/5" }
+    ]
+  },
+  {
+    "id": 36,
+    "nick": "Clutch_or_Kick",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Clutch_or_Kick",
+    "worldRank": 36,
+    "rating": 4300,
+    "stats": { "kd": 0.69, "winrate": 36, "matches": 50, "hs": 19, "adr": 51.5 },
+    "awards": [{ "title": "Clutch King", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:30", "kda": "20/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 16:45", "kda": "18/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 20:00", "kda": "21/15/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:15", "kda": "22/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 21:45", "kda": "19/21/3" }
+    ]
+  },
+  {
+    "id": 37,
+    "nick": "Entry_Fragger",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Entry_Fragger",
+    "worldRank": 37,
+    "rating": 4180,
+    "stats": { "kd": 0.67, "winrate": 35, "matches": 45, "hs": 18, "adr": 50.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 18:15", "kda": "16/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:00", "kda": "20/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 22:30", "kda": "21/15/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 19:45", "kda": "18/20/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 20:15", "kda": "23/14/5" }
+    ]
+  },
+  {
+    "id": 38,
+    "nick": "Support_God",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Support_God",
+    "worldRank": 38,
+    "rating": 4050,
+    "stats": { "kd": 0.65, "winrate": 34, "matches": 40, "hs": 17, "adr": 49.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:15", "kda": "19/17/6" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:30", "kda": "16/20/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 21:00", "kda": "21/15/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 18:15", "kda": "20/19/5" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 22:45", "kda": "17/21/3" }
+    ]
+  },
+  {
+    "id": 39,
+    "nick": "IGL_Master",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=IGL_Master",
+    "worldRank": 39,
+    "rating": 3920,
+    "stats": { "kd": 0.63, "winrate": 33, "matches": 35, "hs": 16, "adr": 48.8 },
+    "awards": [{ "title": "Brain of Team", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:00", "kda": "17/21/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 15:15", "kda": "22/14/4" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 20:30", "kda": "20/16/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:45", "kda": "21/18/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 21:15", "kda": "18/21/4" }
+    ]
+  },
+  {
+    "id": 40,
+    "nick": "Lurker_Pro",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lurker_Pro",
+    "worldRank": 40,
+    "rating": 3800,
+    "stats": { "kd": 0.61, "winrate": 32, "matches": 30, "hs": 15, "adr": 47.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:45", "kda": "19/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 16:00", "kda": "15/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 22:15", "kda": "20/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:30", "kda": "21/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "19.07.2026, 20:45", "kda": "16/20/3" }
+    ]
+  },
+  {
+    "id": 41,
+    "nick": "Rifle_King",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Rifle_King",
+    "worldRank": 41,
+    "rating": 3680,
+    "stats": { "kd": 0.59, "winrate": 31, "matches": 28, "hs": 14, "adr": 46.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 18:30", "kda": "16/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:45", "kda": "19/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 21:00", "kda": "20/15/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 18:15", "kda": "17/20/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:13", "date": "19.07.2026, 22:30", "kda": "21/18/5" }
+    ]
+  },
+  {
+    "id": 42,
+    "nick": "Deagle_OneTap",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Deagle_OneTap",
+    "worldRank": 42,
+    "rating": 3550,
+    "stats": { "kd": 0.57, "winrate": 30, "matches": 25, "hs": 13, "adr": 45.5 },
+    "awards": [{ "title": "Lucky Shot", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "18/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 16:15", "kda": "17/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 20:45", "kda": "21/14/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 17:30", "kda": "19/16/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "19.07.2026, 21:00", "kda": "15/21/3" }
+    ]
+  },
+  {
+    "id": 43,
+    "nick": "Ak47_Spray",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ak47_Spray",
+    "worldRank": 43,
+    "rating": 3420,
+    "stats": { "kd": 0.55, "winrate": 29, "matches": 22, "hs": 12, "adr": 44.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:45", "kda": "16/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "21.07.2026, 15:30", "kda": "19/15/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 22:00", "kda": "20/17/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 19:15", "kda": "18/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 20:30", "kda": "17/21/5" }
+    ]
+  },
+  {
+    "id": 44,
+    "nick": "M4A4_Tap",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=M4A4_Tap",
+    "worldRank": 44,
+    "rating": 3300,
+    "stats": { "kd": 0.53, "winrate": 28, "matches": 20, "hs": 11, "adr": 43.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:11", "date": "21.07.2026, 19:15", "kda": "17/16/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:00", "kda": "14/20/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "20.07.2026, 21:30", "kda": "20/14/5" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:12", "date": "20.07.2026, 18:00", "kda": "18/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 22:15", "kda": "15/21/3" }
+    ]
+  },
+  {
+    "id": 45,
+    "nick": "USP_Silent",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=USP_Silent",
+    "worldRank": 45,
+    "rating": 3180,
+    "stats": { "kd": 0.51, "winrate": 27, "matches": 18, "hs": 10, "adr": 42.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 18:30", "kda": "13/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:45", "kda": "18/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 20:15", "kda": "19/15/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "15:16", "date": "20.07.2026, 17:30", "kda": "16/20/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 21:00", "kda": "21/14/5" }
+    ]
+  },
+  {
+    "id": 46,
+    "nick": "Glock_Flick",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Glock_Flick",
+    "worldRank": 46,
+    "rating": 3050,
+    "stats": { "kd": 0.49, "winrate": 26, "matches": 15, "hs": 9, "adr": 41.5 },
+    "awards": [{ "title": "Pistol Round", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:00", "kda": "16/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:15", "kda": "14/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 22:45", "kda": "19/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:15", "kda": "18/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 20:30", "kda": "15/21/3" }
+    ]
+  },
+  {
+    "id": 47,
+    "nick": "P250_Armor",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=P250_Armor",
+    "worldRank": 47,
+    "rating": 2920,
+    "stats": { "kd": 0.47, "winrate": 25, "matches": 12, "hs": 8, "adr": 40.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "loss", "score": "15:16", "date": "21.07.2026, 18:45", "kda": "15/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 15:30", "kda": "20/14/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 21:00", "kda": "18/16/3" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "20.07.2026, 18:30", "kda": "14/20/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "win", "score": "16:12", "date": "19.07.2026, 22:15", "kda": "19/17/5" }
+    ]
+  },
+  {
+    "id": 48,
+    "nick": "Five_Seven",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Five_Seven",
+    "worldRank": 48,
+    "rating": 2800,
+    "stats": { "kd": 0.45, "winrate": 24, "matches": 10, "hs": 7, "adr": 39.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:30", "kda": "15/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 16:45", "kda": "14/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 20:00", "kda": "18/15/5" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:15", "kda": "19/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 21:45", "kda": "16/21/3" }
+    ]
+  },
+  {
+    "id": 49,
+    "nick": "CZ_Auto",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=CZ_Auto",
+    "worldRank": 49,
+    "rating": 2680,
+    "stats": { "kd": 0.43, "winrate": 23, "matches": 8, "hs": 6, "adr": 38.8 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 18:15", "kda": "13/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:11", "date": "21.07.2026, 15:00", "kda": "17/16/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:10", "date": "20.07.2026, 22:30", "kda": "18/15/3" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "20.07.2026, 19:45", "kda": "15/20/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:9", "date": "19.07.2026, 20:15", "kda": "20/14/5" }
+    ]
+  },
+  {
+    "id": 50,
+    "nick": "MAC10_Rush",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MAC10_Rush",
+    "worldRank": 50,
+    "rating": 2550,
+    "stats": { "kd": 0.41, "winrate": 22, "matches": 6, "hs": 5, "adr": 37.5 },
+    "awards": [{ "title": "Rush B", "icon": "https://cdn-icons-png.flaticon.com/512/3112/3112946.png" }],
+    "matchHistory": [
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:15", "kda": "14/17/4" },
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "loss", "score": "13:16", "date": "21.07.2026, 16:30", "kda": "13/20/5" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 21:00", "kda": "18/15/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 18:15", "kda": "17/19/5" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "14:16", "date": "19.07.2026, 22:45", "kda": "14/21/3" }
+    ]
+  },
+  {
+    "id": 51,
+    "nick": "MP9_Run",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MP9_Run",
+    "worldRank": 51,
+    "rating": 2420,
+    "stats": { "kd": 0.39, "winrate": 21, "matches": 5, "hs": 4, "adr": 36.2 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "loss", "score": "14:16", "date": "21.07.2026, 18:00", "kda": "14/21/4" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:9", "date": "21.07.2026, 15:15", "kda": "19/14/5" },
+      { "map": "Vertigo", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/5/5e/Vertigo_logo.png", "result": "win", "score": "16:11", "date": "20.07.2026, 20:30", "kda": "17/16/3" },
+      { "map": "Nuke", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/9/97/Nuke-logo.png", "result": "win", "score": "16:13", "date": "20.07.2026, 17:45", "kda": "18/18/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "15:16", "date": "19.07.2026, 21:15", "kda": "15/21/3" }
+    ]
+  },
+  {
+    "id": 52,
+    "nick": "Bizon_Spray",
+    "team": "FREE",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Bizon_Spray",
+    "worldRank": 52,
+    "rating": 2300,
+    "stats": { "kd": 0.37, "winrate": 20, "matches": 4, "hs": 3, "adr": 35.5 },
+    "awards": [],
+    "matchHistory": [
+      { "map": "Ancient", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/8/87/Ancient_logo.png", "result": "win", "score": "16:12", "date": "21.07.2026, 19:45", "kda": "13/17/4" },
+      { "map": "Anubis", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/a/a6/Anubis_logo.png", "result": "loss", "score": "12:16", "date": "21.07.2026, 16:00", "kda": "12/21/3" },
+      { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:10", "date": "20.07.2026, 22:15", "kda": "17/15/5" },
+      { "map": "Overpass", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/6/6c/Overpass_logo.png", "result": "win", "score": "16:14", "date": "20.07.2026, 19:30", "kda": "18/19/4" },
+      { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "loss", "score": "13:16", "date": "19.07.2026, 20:45", "kda": "13/20/3" }
+    ]
+  }
+]
