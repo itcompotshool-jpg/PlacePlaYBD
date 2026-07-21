@@ -7,7 +7,7 @@
     "worldRank": 1,
     "rating": 9250,
     "stats": { "kd": 1.58, "winrate": 76, "matches": 412, "hs": 61, "adr": 92.4 },
-    "awards": [{ "title": "Global Elite", "icon": "https://cdn-icons-png.flaticon.com/512/5260/5260670.png" }],
+    "awards": [{ "title": "Global Elite", "icon": "https://avatars.mds.yandex.net/i?id=ca65672fae8159009e6f560e68d57809_l-5428273-images-thumbs&n=13" }],
     "matchHistory": [
       { "map": "Mirage", "mapImg": "https://steamcommunity-a.akamaihd.net/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXQ9Q1LO5kNoBhSQl-fROuh28rQR1R2KQFoprOrFAppwfLPdAJO7c6xkc7exfOhZeOEwjkFsJIn07-Zrdzwjgft_hY6Y2n6LIOWIVJqaVCD-AS2366x0kUGiqtn", "result": "win", "score": "16:8", "date": "21.07.2026, 18:30", "kda": "32/12/5" },
       { "map": "Inferno", "mapImg": "https://static.wikia.nocookie.net/counterstrike/images/0/0a/CS2_inferno_logo.png", "result": "win", "score": "16:14", "date": "21.07.2026, 15:20", "kda": "28/19/4" },
@@ -18,11 +18,11 @@
   },
   {
     "id": 2,
-    "nick": "bracker_pro",
-    "team": "T1_AC",
-    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=bracker_pro",
+    "nick": "Bracker",
+    "team": "ALPHA",
+    "avatar": "https://i.pinimg.com/videos/thumbnails/originals/c1/2a/76/c12a7680876b62e60088a26424c56aa7.0000000.jpg",
     "worldRank": 2,
-    "rating": 8980,
+    "rating": 9230,
     "stats": { "kd": 1.51, "winrate": 73, "matches": 385, "hs": 58, "adr": 89.1 },
     "awards": [{ "title": "MVP Сезона", "icon": "https://cdn-icons-png.flaticon.com/512/2583/2583344.png" }],
     "matchHistory": [
